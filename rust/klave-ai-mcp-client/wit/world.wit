@@ -1,0 +1,66 @@
+package component:klave-ai-mcp-client;
+
+/// MCP Client world for the Klave platform
+world klave-ai-mcp-client {
+    export register-routes: func();
+    export reset-identities: func();
+    export get-identity: func();
+
+    // MCP Server Management
+    export mcp-server-create: func(cmd: string);
+    export mcp-server-delete: func(cmd: string);
+    export mcp-server-list: func(cmd: string);
+    export mcp-capabilities-list: func(cmd: string);
+    export mcp-update-tools: func(cmd: string);
+    
+    // User-Scoped MCP Server Management
+    export mcp-server-create-for-user: func(cmd: string);
+    export mcp-server-list-for-user: func(cmd: string);
+    
+    // User Management & Association
+    export user-register-token: func(cmd: string);
+    export user-associate-context: func(cmd: string);
+    export user-get-contexts: func(cmd: string);
+    export user-get-sessions: func(cmd: string);
+    export user-cleanup-inactive: func(cmd: string);
+    export user-check-token-limit: func(cmd: string);
+    export user-set-token-limit: func(cmd: string);
+    export user-update-usage: func(cmd: string);
+    export user-update-context-usage: func(cmd: string);
+
+    // MCP Tool Operations
+    export mcp-tool-list: func(cmd: string);
+    export mcp-tool-call: func(cmd: string);
+
+    // MCP Resource Operations
+    export mcp-resource-list: func(cmd: string);
+    export mcp-resource-read: func(cmd: string);
+
+    // MCP Prompt Operations
+    export mcp-prompt-list: func(cmd: string);
+    export mcp-prompt-get: func(cmd: string);
+
+    // MCP Session Management
+    export mcp-session-initialize: func(cmd: string);
+    export mcp-session-update: func(cmd: string);
+    export mcp-session-status: func(cmd: string);
+    export mcp-session-close: func(cmd: string);
+
+    // LLM Context Management
+    export llm-context-create: func(cmd: string);
+    export llm-context-delete: func(cmd: string);
+    export llm-context-add-tools: func(cmd: string);
+    export llm-context-send-prompt: func(cmd: string);
+    export llm-context-get-response: func(cmd: string);
+    export llm-context-get-messages: func(cmd: string);
+    export llm-context-get-parameters: func(cmd: string);
+    export llm-context-get-cumulative-usage-metrics: func(cmd: string);
+    export llm-context-get-usage-metrics-history: func(cmd: string);
+
+    // Graph/Model Management
+    export graph-save-component: func(cmd: string);
+    export graph-load-by-name: func(cmd: string);
+    export graph-unload-by-name: func(cmd: string);
+    export graph-models: func(cmd: string);
+
+}

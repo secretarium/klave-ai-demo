@@ -1,0 +1,32 @@
+package component:klave-ai-rag-mcp-server;
+
+/// An example world for the component to target.
+world klave-ai-rag-mcp-server {
+    export register-routes: func();
+
+    export pgsql-create: func(cmd: string);
+    export pgsql-delete: func(cmd: string);
+    export pgsql-list: func(cmd: string);
+
+    export rag-create: func(cmd: string);
+    export rag-delete: func(cmd: string);
+    export rag-list: func(cmd: string);
+    export rag-add-document: func(cmd: string);
+    export rag-delete-document: func(cmd: string);
+    export rag-document-list: func(cmd: string);    
+
+    export graph-save-component: func(cmd: string);
+    export graph-load-by-name: func(cmd: string);
+    export graph-unload-by-name: func(cmd: string);
+    export graph-models: func(cmd: string);
+
+    export mcp-initialize: func(cmd: string);
+    export mcp-initialized: func(cmd: string);
+    export mcp-tool-list: func(cmd: string);
+    export mcp-tool-call: func(cmd: string);
+
+    export ocr-create: func(cmd: string);
+    export ocr-delete: func(cmd: string);
+    export ocr-list: func(cmd: string);
+    export ocr-upload: func(cmd: string);
+}
